@@ -10,8 +10,10 @@ UPDATE Units SET Combat = 72 WHERE Type = 'UNIT_FLEET_DESTROYER';
 UPDATE Units SET Combat = 86 WHERE Type = 'UNIT_SENSOR_COMBAT_SHIP';
 
 UPDATE Units SET Combat = 50, RangedCombat = 50 WHERE Type = 'UNIT_CRUISER';
+UPDATE Units SET Combat = 50, RangedCombat = 50 WHERE Type = 'UNIT_CD_KAIMILOA';
 UPDATE Units SET Combat = 62, RangedCombat = 60 WHERE Type = 'UNIT_DREADNOUGHT';
 UPDATE Units SET Combat = 67, RangedCombat = 65 WHERE Type = 'UNIT_MIKASA';
+UPDATE Units SET Combat = 74, RangedCombat = 65 WHERE Type = 'UNIT_CD_TROLLE'; -- Kystforsvarsskib
 UPDATE Units SET Combat = 85, RangedCombat = 70 WHERE Type = 'UNIT_BATTLESHIP';
 UPDATE Units SET Combat = 105, RangedCombat = 80 WHERE Type = 'UNIT_MISSILE_CRUISER';
 
@@ -64,15 +66,19 @@ SET Text = '+66% [ICON_STRENGTH] Combat Strength VS [COLOR_POSITIVE_TEXT]Submari
 WHERE Tag = 'TXT_KEY_PROMOTION_ANTI_SUBMARINE_II_HELP';
 
 DELETE FROM Unit_FreePromotions
-WHERE UnitType = 'UNIT_MISSILE_CRUISER' AND PromotionType = 'PROMOTION_ARMOR_PLATING_1';
+WHERE UnitType IN (SELECT Type FROM Units WHERE Class = 'UNITCLASS_MISSILE_CRUISER')
+AND PromotionType = 'PROMOTION_ARMOR_PLATING_1';
 
 INSERT INTO Unit_FreePromotions
 	(UnitType, PromotionType)
-VALUES
-	('UNIT_DREADNOUGHT', 'PROMOTION_HEAVY_FIRE'),
-	('UNIT_MIKASA', 'PROMOTION_HEAVY_FIRE'),
-	('UNIT_BATTLESHIP', 'PROMOTION_HEAVY_FIRE'),
-	('UNIT_MISSILE_CRUISER', 'PROMOTION_HEAVY_FIRE');
+SELECT
+	Type, 'PROMOTION_HEAVY_FIRE'
+FROM Units
+WHERE Class IN (
+	'UNITCLASS_DREADNOUGHT',
+	'UNITCLASS_BATTLESHIP',
+	'UNITCLASS_MISSILE_CRUISER'
+);
 
 ----------------------------------------------------
 -- Naval Ranged promotion rework

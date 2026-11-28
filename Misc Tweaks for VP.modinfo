@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Mod id="8562c016-f5bb-79a3-b37e-a73cba215fe9" version="16">
+<Mod id="8562c016-f5bb-79a3-b37e-a73cba215fe9" version="17">
 	<Properties>
 		<Name>Misc Tweaks for VP</Name>
-		<Teaser>for VP 5.3+</Teaser>
+		<Teaser>for VP 5.5+</Teaser>
 		<Description>Miscellaneous changes aimed for improving VP experience</Description>
 		<Authors>azum4roll</Authors>
 		<HideSetupGame>0</HideSetupGame>
@@ -21,40 +21,61 @@
 		<Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="17" maxversion="999" title="(2) Community Balance Overhaul" />
 	</Dependencies>
 	<References>
-		<Mod id="d1b6328c-ff44-4b0d-aad7-c657f83610cd" minversion="150" maxversion="999" title="(1) Community Patch" />
+		<Mod id="d1b6328c-ff44-4b0d-aad7-c657f83610cd" minversion="151" maxversion="999" title="(1) Community Patch" />
 		<Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="17" maxversion="999" title="(2) Community Balance Overhaul" />
 		<Mod id="4abc16dc-5010-47d1-af6a-7d51a2674a35" minversion="2" maxversion="999" title="Kushan Empire for VP" />
 		<Mod id="dcdaabd2-b224-4680-bdc0-d8692a1a1249" minversion="0" maxversion="999" title="Colonialist Legacies’ Inuit for VP" />
+		<Mod id="3a58a70e-2c4e-4534-85ac-cdac391bc624" minversion="1" maxversion="999" title="The Garamantes for VP" />
 		<Mod id="a08a3228-022a-4681-b1a1-aab5dcccb857" minversion="0" maxversion="999" title="JFD's Prussia (Frederick) for VP" />
-		<Mod id="e18fa286-5ee0-4869-b15f-cc7291280e86" minversion="0" maxversion="999" title="Afghanistan for VP" />
+		<Mod id="e18fa286-5ee0-4869-b15f-cc7291280e86" minversion="7" maxversion="999" title="Afghanistan for VP" />
 		<Mod id="clqm1mt6-al70-p2m7-0dm7-1g5oc5o39f34" minversion="6" maxversion="999" title="Manchus for VP" />
-		<Mod id="8dac91b6-191b-4698-b762-0256963343ac" minversion="2" maxversion="999" title="Jarcast's The Navajo for VP" />
+		<Mod id="8dac91b6-191b-4698-b762-0256963343ac" minversion="3" maxversion="999" title="Jarcast's The Navajo for VP" />
 		<Mod id="b1382f7b-6a9d-4f35-80f5-6467bed3fa7e" minversion="1" maxversion="999" title="Hololive - Ouro Kronii's Kronii" />
-		<Mod id="b2eb6d1e-1fcb-4a0d-829c-51691aa3183a" minversion="17" maxversion="999" title="Unique City-States" />
+		<Mod id="b2eb6d1e-1fcb-4a0d-829c-51691aa3183a" minversion="19" maxversion="999" title="Unique City-States" />
 		<Mod id="98c7f9e2-1gg3-5841-8gc7-41bde72f2f47" minversion="7" maxversion="999" title="Hokath's Proposals" />
-		<Mod id="9db218ee-7efa-4b4c-c234-014666n8l33t" minversion="1" maxversion="999" title="Semper Fidelis" />
+		<Mod id="9db218ee-7efa-4b4c-c234-014666n8l33t" minversion="7" maxversion="999" title="Semper Fidelis" />
+		<Mod id="87b2deae-83cb-9b88-9017-79e741d3739c" minversion="22" maxversion="999" title="Enlightenment Era for VP" />
+		<Mod id="99c7f9e2-1ff4-9941-8gc7-41bde72g3g99" minversion="10" maxversion="999" title="JFD's Cultural Diversity - (2a) (Gameplay) Unique Components" />
 	</References>
 	<Files>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf0" import="0">SkirmisherChanges.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf1" import="0">NavalUnitChanges.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf2" import="0">LandUnitChanges.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf3" import="0">OtherChanges.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf4" import="0">Civilizations/Japan.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf5" import="0">Civilizations/Morocco.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf6" import="0">Civilizations/Polynesia.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf7" import="0">Civilizations/Sweden.sql</File>
-		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf8" import="0">Compatibility/Hokaths Proposals.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf0" import="0">ArtistryChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf1" import="0">LandUnitChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf2" import="0">ManufactoryChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf3" import="0">NationalWonderChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf4" import="0">NavalUnitChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf5" import="0">OtherChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf6" import="0">ResourceChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf7" import="0">SkirmisherChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf8" import="0">SupplyChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbf9" import="0">TourismChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfa" import="0">TraditionChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfb" import="0">UniversalismChanges.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfc" import="0">Civilizations/Japan.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfd" import="0">Civilizations/Morocco.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfe" import="0">Civilizations/Polynesia.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbff" import="0">Civilizations/Sweden.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfg" import="0">Compatibility/Enlightenment Era.sql</File>
+		<File md5="a3582fe0df0bfbd583f97bbf7ed5fbfh" import="0">Compatibility/Hokaths Proposals.sql</File>
 	</Files>
 	<Actions>
 		<OnModActivated>
-			<UpdateDatabase>SkirmisherChanges.sql</UpdateDatabase>
-			<UpdateDatabase>NavalUnitChanges.sql</UpdateDatabase>
+			<UpdateDatabase>ArtistryChanges.sql</UpdateDatabase>
 			<UpdateDatabase>LandUnitChanges.sql</UpdateDatabase>
+			<UpdateDatabase>ManufactoryChanges.sql</UpdateDatabase>
+			<UpdateDatabase>NationalWonderChanges.sql</UpdateDatabase>
+			<UpdateDatabase>NavalUnitChanges.sql</UpdateDatabase>
 			<UpdateDatabase>OtherChanges.sql</UpdateDatabase>
+			<UpdateDatabase>ResourceChanges.sql</UpdateDatabase>
+			<UpdateDatabase>SkirmisherChanges.sql</UpdateDatabase>
+			<UpdateDatabase>SupplyChanges.sql</UpdateDatabase>
+			<UpdateDatabase>TourismChanges.sql</UpdateDatabase>
+			<UpdateDatabase>TraditionChanges.sql</UpdateDatabase>
+			<UpdateDatabase>UniversalismChanges.sql</UpdateDatabase>
 			<UpdateDatabase>Civilizations/Japan.sql</UpdateDatabase>
 			<UpdateDatabase>Civilizations/Morocco.sql</UpdateDatabase>
 			<UpdateDatabase>Civilizations/Polynesia.sql</UpdateDatabase>
 			<UpdateDatabase>Civilizations/Sweden.sql</UpdateDatabase>
+			<UpdateDatabase>Compatibility/Enlightenment Era.sql</UpdateDatabase>
 			<UpdateDatabase>Compatibility/Hokaths Proposals.sql</UpdateDatabase>
 		</OnModActivated>
 	</Actions>

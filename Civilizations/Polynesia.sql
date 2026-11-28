@@ -33,7 +33,7 @@ WHERE Tag = 'TXT_KEY_PROMOTION_HOMELAND_GUARDIAN_BOOGALOO_HELP';
 
 -- Text
 UPDATE Language_en_US
-SET Text = '+2 [ICON_VISION] Sight when Embarked, can always Embark and move over Oceans. Melee and Gunpowder Units can construct Fishing Boats. Units gain +20% [ICON_STRENGTH] Combat Strength within 2 tiles of an owned Moai. No [ICON_HAPPINESS_3] Unhappiness from Isolation.'
+SET Text = '+2 [ICON_VISION] Sight when Embarked, can always Embark and move over Oceans. Melee and Gunpowder Units can construct Fishing Boats instantly. Units gain +20% [ICON_STRENGTH] Combat Strength within 2 tiles of an owned Moai. No [ICON_HAPPINESS_3] Unhappiness from Isolation.'
 WHERE Tag = 'TXT_KEY_TRAIT_WAYFINDING';
 
 UPDATE Language_en_US

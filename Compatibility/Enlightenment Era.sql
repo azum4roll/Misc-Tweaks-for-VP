@@ -1,0 +1,28 @@
+CREATE TEMP TABLE Unit_Stats (
+	UnitType TEXT,
+	Combat INTEGER,
+	RangedCombat INTEGER
+);
+
+INSERT INTO Unit_Stats
+	(UnitType, Combat, RangedCombat)
+VALUES
+	('UNIT_CUIRASSIER', 20, 16),
+	('UNIT_SWEDISH_HAKKAPELIITTA', 21, 18),
+	('UNIT_OROMO_CAVALRY', 22, 18),
+	('UNIT_INDIAN_WARELEPHANT', 25, 20),
+	('UNIT_CD_BOLAS_RIDER', 22, 18),
+	('UNIT_JFD_DEATHS_HEAD', 22, 17),
+	('UNIT_JAR_NAABAAHII', 20, 18),
+--
+	('UNIT_EE_DRAGOON', 24, 20),
+	('UNIT_AUSTRIAN_HUSSAR', 26, 21);
+
+UPDATE Units
+SET
+	Combat = (SELECT Combat FROM Unit_Stats WHERE UnitType = Type),
+	RangedCombat = (SELECT RangedCombat FROM Unit_Stats WHERE UnitType = Type)
+WHERE Type IN (SELECT UnitType FROM Unit_Stats)
+AND EXISTS (SELECT 1 FROM Units WHERE Type = 'UNIT_EE_DRAGOON');
+
+DROP TABLE Unit_Stats;

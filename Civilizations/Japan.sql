@@ -1,21 +1,6 @@
 -- Nerf Bushido
 UPDATE UnitPromotions SET StrongerDamaged = 0, FightWellDamaged = 1 WHERE RankList = 'BUSHIDO';
 
--- Remove extra engineer slot
-UPDATE Buildings SET SpecialistCount = 1 WHERE Type = 'BUILDING_TATARA';
-
--- Remove free iron node
-DELETE FROM Building_ResourcePlotsToPlace WHERE BuildingType = 'BUILDING_TATARA';
-
--- Add free iron on building instead
-INSERT INTO Building_ResourceQuantity
-	(BuildingType, ResourceType, Quantity)
-VALUES
-	('BUILDING_TATARA', 'RESOURCE_IRON', 1);
-
--- Nerf yields from combat
-UPDATE Building_YieldFromCombatExperienceTimes100 SET Yield = 100 WHERE BuildingType = 'BUILDING_TATARA';
-
 UPDATE Language_en_US
 SET Text = '+20% [ICON_STRENGTH] Combat Strength when attacking [COLOR_POSITIVE_TEXT]Units at or below 50% HP[ENDCOLOR].[NEWLINE]Eliminate combat penalties for attacking or defending against Melee Attacks while [ICON_POSITIVE_TEXT]Wounded[ENDCOLOR].[NEWLINE]Heal 10 HP after defeating an Enemy Unit.'
 WHERE Tag = 'TXT_KEY_PROMOTION_RIGHTEOUSNESS_HELP';
