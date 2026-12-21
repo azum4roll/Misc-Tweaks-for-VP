@@ -139,7 +139,7 @@ VALUES
 UPDATE UnitPromotions SET PromotionPrereqOr3 = 'PROMOTION_TARGETING_1', PromotionPrereqOr4 = 'PROMOTION_BOMBARDMENT_1' WHERE Type = 'PROMOTION_NAVIGATOR_1';
 
 -- Targeting 1 -> Splash
-UPDATE UnitPromotions SET PromotionPrereqOr2 = 'PROMOTION_TARGETING_1' WHERE Type = 'PROMOTION_SPLASH_1';
+UPDATE UnitPromotions SET PromotionPrereqOr1 = 'PROMOTION_TARGETING_1' WHERE Type = 'PROMOTION_SPLASH_1';
 
 -- Bombardment 1 -> Shrapnel Rounds
 UPDATE UnitPromotions SET PromotionPrereqOr1 = 'PROMOTION_BOMBARDMENT_1' WHERE Type = 'PROMOTION_SHRAPNEL_ROUNDS_1';
